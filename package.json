@@ -1,0 +1,21 @@
+{
+  "name": "first-node-app",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node .",
+    "read:file": "node read-file.js",
+    "create:file": "node create-file.js",
+    "edit:file": "node edit-file.js",
+    "delete:file": "node delete-file.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "prompt-sync": "^4.2.0"
+  }
+}
